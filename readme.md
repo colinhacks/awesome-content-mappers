@@ -37,6 +37,7 @@ Content mappers arrived in TypeScript 7.1. A project registers one for a set of 
 - [@causeeffect/jsx-content-mapper](https://github.com/crutchcorn/causeeffect/tree/main/packages/jsx-content-mapper) ![GitHub stars](https://img.shields.io/github/stars/crutchcorn/causeeffect?style=flat&label=%E2%98%85) - Types JSX generator components for Effect, with generator types preserved.
 - [@webda/content-mapper](https://github.com/loopingz/webda.io/tree/main/packages/content-mapper) ![GitHub stars](https://img.shields.io/github/stars/loopingz/webda.io?style=flat&label=%E2%98%85) - Runs Webda's compile-time code generation on model and service sources.
 - [@lwc-bolts/typescript-content-mapper](https://www.npmjs.com/package/@lwc-bolts/typescript-content-mapper) - Types Salesforce metadata as modules for Lightning Web Components.
+- [san-content-mapper](https://github.com/Taragryen/san-content-mapper) ![GitHub stars](https://img.shields.io/github/stars/Taragryen/san-content-mapper?style=flat&label=%E2%98%85) - Types San single-file components, templates included.
 
 ## Styles
 
