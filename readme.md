@@ -84,6 +84,7 @@ Content mappers arrived in TypeScript 7.1. A project registers one for a set of 
 - [ts-polyglot](https://github.com/mykhailen/ts-polyglot) ![GitHub stars](https://img.shields.io/github/stars/mykhailen/ts-polyglot?style=flat&label=%E2%98%85) - Types functions from C, C++ and Rust files and runs them through Node-API.
 - [Workman](https://github.com/goodpuppies/workman) ![GitHub stars](https://img.shields.io/github/stars/goodpuppies/workman?style=flat&label=%E2%98%85) - Compiler and tools for the Workman programming language, a content mapper among them.
 - [content-mapper-auto](https://github.com/uhyo/content-mapper-auto) ![GitHub stars](https://img.shields.io/github/stars/uhyo/content-mapper-auto?style=flat&label=%E2%98%85) - Has Claude implement a module described in plain English.
+- [glsl-typed](https://github.com/ejm/glsl-typed) ![GitHub stars](https://img.shields.io/github/stars/ejm/glsl-typed?style=flat&label=%E2%98%85) - Types GLSL programs for WebGL.
 
 ## Building content mappers
 
