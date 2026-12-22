@@ -92,6 +92,7 @@ Content mappers arrived in TypeScript 7.1. A project registers one for a set of 
 - [muggle-string](https://github.com/johnsoncodehk/muggle-string) ![GitHub stars](https://img.shields.io/github/stars/johnsoncodehk/muggle-string?style=flat&label=%E2%98%85) - Source rewriting that maps the result back as spans and source maps.
 - [content-mapper-starter](https://github.com/colinhacks/content-mapper-starter) ![GitHub stars](https://img.shields.io/github/stars/colinhacks/content-mapper-starter?style=flat&label=%E2%98%85) - Starter kit whose one transform types the import and runs in Node.js, Bun, Vite, esbuild and other hosts.
 - [content-mapper-sample](https://github.com/DanielRosenwasser/content-mapper-sample) ![GitHub stars](https://img.shields.io/github/stars/DanielRosenwasser/content-mapper-sample?style=flat&label=%E2%98%85) - Sample mapper for script blocks in DHTML files, with an example project and a VS Code extension.
+- [mapper-doctor](https://github.com/EnderRomantice/mapper-doctor) - Checks a CSS Modules mapper’s inferred keys against Vite’s build exports.
 
 ## Resources
 
